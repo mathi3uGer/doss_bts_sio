@@ -46,9 +46,9 @@ p,li{color:#c3cbd5;font-size:15px}table{border-collapse:collapse;width:100%}td{b
 
 <h2>Difficultés rencontrées</h2>
 <p><strong>Problème :</strong> après le remplacement, les postes et le réseau fonctionnaient, mais les téléphones IP restaient bloqués en chargement.</p>
-<p><strong>Cause :</strong> dans la configuration du nouveau commutateur, je n'avais pas déclaré le VLAN de la téléphonie comme VLAN voix (option <code>voice</code>). Sans cette ligne, les téléphones ne récupéraient pas leur configuration.</p>
+<p><strong>Cause :</strong> j'ai configuré le nouveau commutateur à partir du modèle de configuration fourni par le service. Ce modèle ne déclarait pas le VLAN de la téléphonie comme VLAN voix (option <code>voice</code>), et je ne savais pas encore que cette ligne était nécessaire. Sans elle, les téléphones ne récupéraient pas leur configuration.</p>
 <p><strong>Solution :</strong> l'agent qui m'encadrait a identifié l'oubli et ajouté la ligne <code>voice</code>. Les téléphones ont ensuite démarré normalement.</p>
-<p><strong>Ce que j'en retiens :</strong> un VLAN voix ne se configure pas comme un VLAN de données. Depuis, je vérifie ce paramètre et je teste un téléphone IP avant de considérer une intervention comme terminée.</p>
+<p><strong>Ce que j'en retiens :</strong> un VLAN voix ne se configure pas comme un VLAN de données. Un modèle de configuration doit être vérifié et adapté au site. Depuis, je vérifie ce paramètre et je teste un téléphone IP avant de considérer une intervention comme terminée. <span class="fill-me">[Si c'est le cas : le modèle a ensuite été mis à jour avec la ligne voice.]</span></p>
 
 <h2>Résultat</h2>
 <p><span class="fill-me">[Durée de la coupure, nombre de postes rétablis, retour des agents]</span></p>
