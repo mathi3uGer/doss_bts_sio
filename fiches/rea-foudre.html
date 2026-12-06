@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Fiche détaillée - Remplacement d'un commutateur endommagé par la foudre à la MDPH</title>
 <style>
+code{font-family:'JetBrains Mono',monospace;font-size:13px;color:#3ecf8e}
 @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=IBM+Plex+Sans:wght@400;600;700&display=swap');
 body{margin:0;background:#12161c;color:#e7ebf0;font-family:'IBM Plex Sans',sans-serif;line-height:1.6}
 .wrap{max-width:820px;margin:0 auto;padding:28px 20px 80px}
@@ -42,6 +43,12 @@ p,li{color:#c3cbd5;font-size:15px}table{border-collapse:collapse;width:100%}td{b
 
 <h2>Étapes réalisées</h2>
 <ol><li>Diagnostic : <span class="fill-me">[comment vous avez constaté que le commutateur était hors service]</span></li><li>Récupération de la configuration : <span class="fill-me">[sauvegarde existante, copie d'un switch voisin, plan des VLAN…]</span></li><li>Remplacement physique du commutateur et recâblage des ports.</li><li>Configuration : VLAN, liaisons trunk, <span class="fill-me">[autres paramètres]</span>, sauvegarde de la configuration.</li><li>Tests de connexion avec les utilisateurs du site.</li></ol>
+
+<h2>Difficultés rencontrées</h2>
+<p><strong>Problème :</strong> après le remplacement, les postes et le réseau fonctionnaient, mais les téléphones IP restaient bloqués en chargement.</p>
+<p><strong>Cause :</strong> dans la configuration du nouveau commutateur, je n'avais pas déclaré le VLAN de la téléphonie comme VLAN voix (option <code>voice</code>). Sans cette ligne, les téléphones ne récupéraient pas leur configuration.</p>
+<p><strong>Solution :</strong> l'agent qui m'encadrait a identifié l'oubli et ajouté la ligne <code>voice</code>. Les téléphones ont ensuite démarré normalement.</p>
+<p><strong>Ce que j'en retiens :</strong> un VLAN voix ne se configure pas comme un VLAN de données. Depuis, je vérifie ce paramètre et je teste un téléphone IP avant de considérer une intervention comme terminée.</p>
 
 <h2>Résultat</h2>
 <p><span class="fill-me">[Durée de la coupure, nombre de postes rétablis, retour des agents]</span></p>
