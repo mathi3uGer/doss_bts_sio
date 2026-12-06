@@ -22,7 +22,7 @@ p,li{color:#c3cbd5;font-size:15px}table{border-collapse:collapse;width:100%}td{b
 <a class="back" href="../index.html">&larr; Retour au portfolio</a>
 <div class="eyebrow">Fiche détaillée / Situation professionnelle</div>
 <h1>Remplacement d'un commutateur endommagé par la foudre à la MDPH</h1>
-<div class="tags"><span class="tag">commutateur Aruba</span><span class="tag">incident</span><span class="tag">MDPH</span></div>
+<div class="tags"><span class="tag">Commutateur Aruba</span><span class="tag">Incident</span><span class="tag">MDPH</span></div>
 
 <h2>Identification</h2>
 <table>
@@ -45,23 +45,23 @@ p,li{color:#c3cbd5;font-size:15px}table{border-collapse:collapse;width:100%}td{b
 <ol><li>Signalement de la panne par la MDPH, puis déplacement sur site avec l'équipe pour constater le problème : plus d'Internet, de téléphones IP ni d'imprimantes, à cause du commutateur mis hors service par l'orage. Les autres équipements étaient allumés : le commutateur était le seul élément hors service.</li><li>Le lendemain, configuration du nouveau commutateur Aruba HPE 6200F, qui m'a été confiée. Je m'y suis connecté avec PuTTY en liaison série (port console), en réglant la vitesse indiquée dans la documentation du constructeur (115200 bauds par défaut sur AOS-CX). J'ai ensuite repris une ancienne configuration comme base (VLAN, liaisons trunk).</li><li>Retour sur site : débranchement de tous les câbles de l'ancien commutateur, puis dévissage et retrait de la mini-baie.</li><li>Installation du nouveau commutateur dans la mini-baie, rebranchement des câbles et organisation propre du câblage.</li><li>Tests des équipements du site : postes, imprimantes IP et téléphones IP. Tout fonctionnait, sauf les téléphones IP qui restaient bloqués en chargement (voir « Difficultés rencontrées »).</li></ol>
 
 <h2>Difficultés rencontrées</h2>
-<p><strong>Problème :</strong> après le remplacement, les postes et le réseau fonctionnaient, mais les téléphones IP restaient bloqués en chargement.</p>
-<p><strong>Cause :</strong> j'ai configuré le nouveau commutateur à partir du modèle de configuration fourni par le service. Ce modèle ne déclarait pas le VLAN de la téléphonie comme VLAN voix (option <code>voice</code>), et je ne savais pas encore que cette ligne était nécessaire. Sans elle, les téléphones ne récupéraient pas leur configuration.</p>
-<p><strong>Solution :</strong> l'agent qui m'encadrait a identifié l'oubli et ajouté la ligne <code>voice</code>. Les téléphones ont ensuite démarré normalement.</p>
-<p><strong>Ce que j'en retiens :</strong> un VLAN voix ne se configure pas comme un VLAN de données. Un modèle de configuration doit être vérifié et adapté au site. Depuis, je vérifie ce paramètre et je teste un téléphone IP avant de considérer une intervention comme terminée. <span class="fill-me">[Si c'est le cas : le modèle a ensuite été mis à jour avec la ligne voice.]</span></p>
+<p><strong>Problème :</strong> Après le remplacement, les postes et le réseau fonctionnaient, mais les téléphones IP restaient bloqués en chargement.</p>
+<p><strong>Cause :</strong> J'ai configuré le nouveau commutateur à partir du modèle de configuration fourni par le service. Ce modèle ne déclarait pas le VLAN de la téléphonie comme VLAN voix (option <code>voice</code>), et je ne savais pas encore que cette ligne était nécessaire. Sans elle, les téléphones ne récupéraient pas leur configuration.</p>
+<p><strong>Solution :</strong> L'agent qui m'encadrait a identifié l'oubli et ajouté la ligne <code>voice</code>. Les téléphones ont ensuite démarré normalement.</p>
+<p><strong>Ce que j'en retiens :</strong> Un VLAN voix ne se configure pas comme un VLAN de données. Un modèle de configuration doit être vérifié et adapté au site. Depuis, je vérifie ce paramètre et je teste un téléphone IP avant de considérer une intervention comme terminée. <span class="fill-me">[Si c'est le cas : le modèle a ensuite été mis à jour avec la ligne voice.]</span></p>
 
 <h2>Résultat</h2>
 <p>Après l'ajout de la ligne <code>voice</code>, tous les équipements du site fonctionnaient : postes, imprimantes IP et téléphones IP. <span class="fill-me">[Durée de la coupure, nombre de postes rétablis, retour des agents]</span></p>
 
 <h2>Compétences mobilisées</h2>
-<ul><li>Répondre aux incidents et aux demandes d'assistance et d'évolution</li><li>Mettre à disposition des utilisateurs un service informatique</li><li>Bloc 2 : installer, tester et déployer une solution d'infrastructure réseau</li><li>Bloc 2 : exploiter, dépanner et superviser une solution d'infrastructure réseau</li></ul>
+<ul><li>Répondre aux incidents et aux demandes d'assistance et d'évolution</li><li>Mettre à disposition des utilisateurs un service informatique</li><li>Bloc 2 : Installer, tester et déployer une solution d'infrastructure réseau</li><li>Bloc 2 : Exploiter, dépanner et superviser une solution d'infrastructure réseau</li></ul>
 
 <h2>Productions associées</h2>
 <p>Photo des téléphones IP bloqués en chargement. <span class="fill-me">[Photo de la mini-baie après intervention, extrait de configuration sans mot de passe]</span></p>
 
 <h2>Bilan</h2>
 <p><span class="fill-me">[Ce que tu as appris, ce que tu ferais différemment]</span></p>
-<p><strong>Piste d'amélioration :</strong> mieux protéger les équipements réseau du site contre les surtensions, avec un onduleur équipé d'une protection parafoudre et un parafoudre sur l'installation électrique. Cela réduirait fortement le risque qu'un nouvel orage mette le commutateur hors service.</p>
+<p><strong>Piste d'amélioration :</strong> Mieux protéger les équipements réseau du site contre les surtensions, avec un onduleur équipé d'une protection parafoudre et un parafoudre sur l'installation électrique. Cela réduirait fortement le risque qu'un nouvel orage mette le commutateur hors service.</p>
 </div>
 </body>
 </html>
