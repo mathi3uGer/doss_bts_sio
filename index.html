@@ -312,6 +312,8 @@
   .sub-panel.active{ display:block; animation: fadein .25s ease; }
 
   .fill-me{ color: var(--led-amber); font-style: italic; }
+  .fiche-btn{ display:inline-block; margin-top:12px; font-family: var(--mono); font-size:12px; color: var(--led-green); border:1px solid var(--led-green-dim); border-radius:4px; padding:4px 10px; text-decoration:none; }
+  .fiche-btn:hover{ background: rgba(62,207,142,0.1); }
 
   /* AJOUT : onglet Compétences */
   @media (max-width: 640px){ .port{ flex: 1 1 calc(50% - 5px); } }
@@ -486,6 +488,7 @@
             <p><strong>Activités :</strong> intervention sur site, diagnostic de la panne, remplacement du commutateur, reprise de la configuration (VLAN, trunk), tests de connexion avec les utilisateurs. <span class="fill-me">[à préciser : modèle du switch, ce que tu as fait toi-même]</span></p>
             <p><strong>Résultat :</strong> <span class="fill-me">[à compléter : durée de la coupure, nombre de postes rétablis]</span></p>
             <div class="tags"><span class="tag">commutateur</span><span class="tag">incident</span><span class="tag">MDPH</span></div>
+            <a class="fiche-btn" href="fiches/rea-foudre.html">Voir la fiche détaillée &rarr;</a>
           </div>
 
           <div class="card" id="rea-aruba">
@@ -498,6 +501,7 @@
             <p><strong>Activités :</strong> paramétrage des VLAN (modes access/trunk), gestion du VLAN natif, désactivation du routage (<code>no routing</code>), sauvegarde de la configuration (<code>wr mem</code>).</p>
             <p><strong>Résultat :</strong> <span class="fill-me">[à compléter : nombre de switchs, site concerné, validation]</span></p>
             <div class="tags"><span class="tag">Aruba HPE 6200F</span><span class="tag">AOS-CX</span><span class="tag">VLAN</span></div>
+            <a class="fiche-btn" href="fiches/rea-aruba.html">Voir la fiche détaillée &rarr;</a>
           </div>
 
           <div class="card" id="rea-ssh">
@@ -510,6 +514,7 @@
             <p><strong>Activités :</strong> connexion à distance en SSH et mTelnet, identification des adresses MAC bloquées, correction des règles de port security.</p>
             <p><strong>Résultat :</strong> <span class="fill-me">[à compléter]</span></p>
             <div class="tags"><span class="tag">SSH</span><span class="tag">mTelnet</span><span class="tag">port security</span></div>
+            <a class="fiche-btn" href="fiches/rea-ssh.html">Voir la fiche détaillée &rarr;</a>
           </div>
 
           <div class="card" id="rea-vpn">
@@ -522,6 +527,7 @@
             <p><strong>Activités :</strong> observation et assistance sur la mise en place des tunnels IPSec, compréhension de l'architecture de sécurité périmétrique.</p>
             <p><strong>Résultat :</strong> <span class="fill-me">[à compléter]</span></p>
             <div class="tags"><span class="tag">FortiGate</span><span class="tag">IPSec</span><span class="tag">VPN</span></div>
+            <a class="fiche-btn" href="fiches/rea-vpn.html">Voir la fiche détaillée &rarr;</a>
           </div>
         </div>
 
