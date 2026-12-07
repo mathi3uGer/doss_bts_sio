@@ -546,9 +546,9 @@
               <span class="card-date fill-me">[date]</span>
             </div>
             <p><strong>Contexte :</strong> L'objectif était de mettre en place un domaine complet, composé d'un contrôleur de domaine, d'une organisation en unités d'organisation (OU) par service et des comptes utilisateurs de chaque service.</p>
-            <p><strong>Activités :</strong> Mise en place d'un contrôleur de domaine Active Directory avec les services DNS et DHCP, création des unités d'organisation par service, des comptes utilisateurs et des groupes, puis attribution des droits d'accès aux groupes.</p>
-            <p><strong>Résultat :</strong> <span class="fill-me">[Ce qui fonctionnait à la fin : connexion au domaine, GPO appliquées, accès autorisés et refusés testés…]</span></p>
-            <div class="tags"><span class="tag">Active Directory</span><span class="tag">DNS</span><span class="tag">DHCP</span><span class="tag">Droits d'accès</span></div>
+            <p><strong>Activités :</strong> Promotion d'un serveur Windows Server 2022 en contrôleur de domaine, vérification du DNS et configuration d'une étendue DHCP. Création de 4 unités d'organisation (Commercial, Technique, Admin, Informatique), de 7 comptes utilisateurs et d'un groupe de sécurité par service <span class="fill-me">[par script PowerShell ou par l'interface ?]</span>. Jonction d'un poste client Windows au domaine.</p>
+            <p><strong>Résultat :</strong> Domaine opérationnel : le poste client est joint au domaine et un utilisateur du service commercial s'y connecte avec son compte du domaine (vérifié avec <code>whoami</code>). <span class="fill-me">[À confirmer : tous les tests sont passés ?]</span></p>
+            <div class="tags"><span class="tag">Windows Server 2022</span><span class="tag">Active Directory</span><span class="tag">DNS</span><span class="tag">DHCP</span><span class="tag">PowerShell</span></div>
             <a class="fiche-btn" href="fiches/rea-medilog-ad.html">Voir la fiche détaillée &rarr;</a>
           </div>
             <p><strong>Contexte :</strong> <span class="fill-me">[cours ou module concerné, consigne donnée]</span></p>
