@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Fiche détaillée - Medilog - GPO et administration AD</title>
+<title>Fiche détaillée - Medilog - Mise en place d'un domaine Active Directory</title>
 <style>
 code{font-family:'JetBrains Mono',monospace;font-size:13px;color:#3ecf8e}
 @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=IBM+Plex+Sans:wght@400;600;700&display=swap');
@@ -21,35 +21,34 @@ p,li{color:#c3cbd5;font-size:15px}table{border-collapse:collapse;width:100%}td{b
 <div class="wrap">
 <a class="back" href="../index.html">&larr; Retour au portfolio</a>
 <div class="eyebrow">Fiche détaillée / Réalisation en formation</div>
-<h1>Medilog - GPO et administration AD</h1>
-<div class="tags"><span class="tag">GPO</span><span class="tag">Active Directory</span><span class="tag">Droits d'accès</span></div>
+<h1>Medilog - Mise en place d'un domaine Active Directory</h1>
+<div class="tags"><span class="tag">Active Directory</span><span class="tag">Droits d'accès</span></div>
 
 <h2>Identification</h2>
 <table>
 <tr><td>Organisation</td><td>Medilog (entreprise fictive, projet fil rouge de la formation)</td></tr>
-<tr><td>Période</td><td><span class="fill-me">[du JJ/MM/AA au JJ/MM/AA]</span></td></tr>
 </table>
 
 <h2>Contexte</h2>
-<p>Medilog est une entreprise fictive dont l'infrastructure évolue au fil des TP de la formation. <span class="fill-me">[Activité de Medilog, nombre de salariés, services]</span></p>
+<p>Medilog est une entreprise fictive dont l'infrastructure évolue au fil des TP de la formation.</p>
 
 <h2>Besoin</h2>
-<p>Medilog a besoin d'une gestion centralisée de ses utilisateurs, de ses postes et de leurs accès. <span class="fill-me">[Besoin précis donné dans l'énoncé]</span></p>
+<p>Medilog a besoin d'une gestion centralisée de ses utilisateurs, de ses postes et de leurs accès.</p>
 
 <h2>Ressources et contraintes</h2>
-<p>Domaine Active Directory issu de la mission précédente (AD, DNS, DHCP). <span class="fill-me">[Windows Server (version), hyperviseur utilisé, nombre de postes clients, durée du TP]</span></p>
+<p>Un serveur Windows Server 2022 et un poste client Windows, en machines virtuelles.</p>
 
 <h2>Étapes réalisées</h2>
-<ol><li>Point de départ : le domaine Active Directory, avec les services DNS et DHCP, mis en place lors de la mission précédente.</li><li>Création des unités d'organisation, des utilisateurs et des groupes. <span class="fill-me">[organisation choisie : par site, par service…]</span></li><li>Déploiement de stratégies de groupe (GPO). <span class="fill-me">[lesquelles : fond d'écran, lecteurs réseau, restrictions…]</span></li><li>Attribution des droits d'accès aux groupes. <span class="fill-me">[sur quels dossiers, quels droits]</span></li><li>Tests depuis un poste client. <span class="fill-me">[connexion au domaine, application des GPO, accès autorisé et refusé]</span></li></ol>
+<ol><li>Installation du domaine Active Directory medilog.local sur le serveur, avec les services DNS et DHCP.</li><li>Création des unités d'organisation par service (Commercial, Technique, Administratif, Informatique), puis des utilisateurs et des groupes de chaque service.</li><li>Attribution des droits d'accès aux groupes.</li><li>Tests depuis un poste client.</li></ol>
 
-<h2>Résultat</h2>
-<p><span class="fill-me">[Ce qui fonctionnait à la fin]</span></p>
+<h2 hidden>Résultat</h2>
+<p hidden><span class="fill-me">[Ce qui fonctionnait à la fin]</span></p>
 
 <h2>Compétences mobilisées</h2>
-<ul><li>Gérer le patrimoine informatique</li><li>Mettre à disposition des utilisateurs un service informatique</li></ul>
+<ul><li>Gérer le patrimoine informatique</li><li>Mettre à disposition des utilisateurs un service informatique</li><li>Installer, tester et déployer une solution d'infrastructure réseau</li></ul>
 
-<h2>Productions associées</h2>
-<p><span class="fill-me">[Captures de l'AD, des GPO et des tests, tableau des groupes et des droits, procédure]</span></p>
+<h2 hidden>Productions associées</h2>
+<p hidden><span class="fill-me">[Captures de l'AD et des tests, tableau des groupes et des droits, procédure]</span></p>
 
 <h2 hidden>Bilan</h2>
 <p hidden><span class="fill-me">[Ce que tu as appris, ce que tu ferais différemment]</span></p>

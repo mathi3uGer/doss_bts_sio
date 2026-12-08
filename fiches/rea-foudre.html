@@ -35,7 +35,7 @@ p,li{color:#c3cbd5;font-size:15px}table{border-collapse:collapse;width:100%}td{b
 <p>Suite à un orage, la foudre a mis hors service le commutateur de la MDPH. Les agents du site n'avaient plus accès à Internet, aux téléphones IP ni aux imprimantes.</p>
 
 <h2>Besoin</h2>
-<p><span class="fill-me">[Ce qui ne fonctionnait plus pour les agents : réseau, téléphone, applications… et l'urgence de la remise en service]</span></p>
+<p>Rétablir au plus vite l'accès à Internet, aux téléphones IP et aux imprimantes pour les agents du site.</p>
 
 <h2>Ressources et contraintes</h2>
 <p>Nouveau commutateur Aruba HPE 6200F, câble console et PuTTY (liaison série), ancienne configuration servant de base. Contrainte de temps : remettre le site en service le plus rapidement possible, car les agents ne pouvaient plus travailler correctement.</p>
@@ -47,16 +47,16 @@ p,li{color:#c3cbd5;font-size:15px}table{border-collapse:collapse;width:100%}td{b
 <p><strong>Problème :</strong> Après le remplacement, les postes et le réseau fonctionnaient, mais les téléphones IP restaient bloqués en chargement.</p>
 <p><strong>Cause :</strong> J'ai configuré le nouveau commutateur à partir du modèle de configuration fourni par le service. Ce modèle ne déclarait pas le VLAN de la téléphonie comme VLAN voice, et je ne savais pas encore que cette ligne était nécessaire. Sans elle, les téléphones ne récupéraient pas leur configuration.</p>
 <p><strong>Solution :</strong> L'agent qui m'encadrait a identifié l'oubli et ajouté la ligne <code>voice</code>. Les téléphones ont ensuite démarré normalement.</p>
-<p><strong>Ce que j'en retiens :</strong> Un VLAN voice ne se configure pas comme un VLAN de données. Un modèle de configuration doit être vérifié et adapté au site. Depuis, je vérifie ce paramètre et je teste un téléphone IP avant de considérer une intervention comme terminée. <span class="fill-me">[Si c'est le cas : le modèle a ensuite été mis à jour avec la ligne voice.]</span></p>
+<p><strong>Ce que j'en retiens :</strong> Un VLAN voice ne se configure pas comme un VLAN de données. Un modèle de configuration doit être vérifié et adapté au site. Depuis, je vérifie ce paramètre et je teste un téléphone IP avant de considérer une intervention comme terminée.</p>
 
 <h2>Résultat</h2>
 <p>Après l'ajout de la ligne <code>voice</code>, tous les équipements du site fonctionnaient : postes, imprimantes IP et téléphones IP. Le service a été rétabli le lendemain du premier déplacement sur site.</p>
 
 <h2>Compétences mobilisées</h2>
-<ul><li>Répondre aux incidents et aux demandes d'assistance et d'évolution</li><li>Mettre à disposition des utilisateurs un service informatique</li></ul>
+<ul><li>Répondre aux incidents et aux demandes d'assistance et d'évolution</li><li>Mettre à disposition des utilisateurs un service informatique</li><li>Installer, tester et déployer une solution d'infrastructure réseau</li><li>Exploiter, dépanner et superviser une solution d'infrastructure réseau</li></ul>
 
-<h2>Productions associées</h2>
-<p>Photo des téléphones IP bloqués en chargement. <span class="fill-me">[Photo de la mini-baie après intervention, extrait de configuration sans mot de passe]</span></p>
+<h2 hidden>Productions associées</h2>
+<p hidden>Photo des téléphones IP bloqués en chargement. <span class="fill-me">[Photo de la mini-baie après intervention, extrait de configuration sans mot de passe]</span></p>
 
 <h2>Bilan</h2>
 <p hidden><span class="fill-me">[Ce que tu as appris, ce que tu ferais différemment]</span></p>
