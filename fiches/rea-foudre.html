@@ -45,9 +45,9 @@ p,li{color:#c3cbd5;font-size:15px}table{border-collapse:collapse;width:100%}td{b
 
 <h2>Difficultés rencontrées</h2>
 <p><strong>Problème :</strong> Après le remplacement, les postes et le réseau fonctionnaient, mais les téléphones IP restaient bloqués en chargement.</p>
-<p><strong>Cause :</strong> J'ai configuré le nouveau commutateur à partir du modèle de configuration fourni par le service. Ce modèle ne déclarait pas le VLAN de la téléphonie comme VLAN voix (option <code>voice</code>), et je ne savais pas encore que cette ligne était nécessaire. Sans elle, les téléphones ne récupéraient pas leur configuration.</p>
+<p><strong>Cause :</strong> J'ai configuré le nouveau commutateur à partir du modèle de configuration fourni par le service. Ce modèle ne déclarait pas le VLAN de la téléphonie comme VLAN voice (option <code>voice</code>), et je ne savais pas encore que cette ligne était nécessaire. Sans elle, les téléphones ne récupéraient pas leur configuration.</p>
 <p><strong>Solution :</strong> L'agent qui m'encadrait a identifié l'oubli et ajouté la ligne <code>voice</code>. Les téléphones ont ensuite démarré normalement.</p>
-<p><strong>Ce que j'en retiens :</strong> Un VLAN voix ne se configure pas comme un VLAN de données. Un modèle de configuration doit être vérifié et adapté au site. Depuis, je vérifie ce paramètre et je teste un téléphone IP avant de considérer une intervention comme terminée. <span class="fill-me">[Si c'est le cas : le modèle a ensuite été mis à jour avec la ligne voice.]</span></p>
+<p><strong>Ce que j'en retiens :</strong> Un VLAN voice ne se configure pas comme un VLAN de données. Un modèle de configuration doit être vérifié et adapté au site. Depuis, je vérifie ce paramètre et je teste un téléphone IP avant de considérer une intervention comme terminée. <span class="fill-me">[Si c'est le cas : le modèle a ensuite été mis à jour avec la ligne voice.]</span></p>
 
 <h2>Résultat</h2>
 <p>Après l'ajout de la ligne <code>voice</code>, tous les équipements du site fonctionnaient : postes, imprimantes IP et téléphones IP. Le service a été rétabli le lendemain du premier déplacement sur site.</p>
