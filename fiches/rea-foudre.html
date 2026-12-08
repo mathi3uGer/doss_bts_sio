@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fiche détaillée - Remplacement d'un commutateur endommagé par la foudre à la MDPH</title>
+<style>
+code{font-family:'JetBrains Mono',monospace;font-size:13px;color:#3ecf8e}
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=IBM+Plex+Sans:wght@400;600;700&display=swap');
+body{margin:0;background:#12161c;color:#e7ebf0;font-family:'IBM Plex Sans',sans-serif;line-height:1.6}
+.wrap{max-width:820px;margin:0 auto;padding:28px 20px 80px}
+a{color:#56b6c2}.back{font-family:'JetBrains Mono',monospace;font-size:13px;text-decoration:none}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.12em;color:#5c6675;text-transform:uppercase;margin-top:24px}
+h1{font-size:24px;margin:4px 0 16px}h2{font-size:16px;margin:28px 0 8px;color:#3ecf8e;font-family:'JetBrains Mono',monospace}
+p,li{color:#c3cbd5;font-size:15px}table{border-collapse:collapse;width:100%}td{border:1px solid #2b3542;padding:8px 12px;font-size:14px;color:#c3cbd5}td:first-child{color:#e7ebf0;font-weight:600;width:30%}
+.tags{display:flex;gap:6px;flex-wrap:wrap}.tag{font-family:'JetBrains Mono',monospace;font-size:11px;padding:2px 8px;border:1px solid #2b3542;border-radius:3px;color:#56b6c2}
+.fill-me{color:#e8a33d;font-style:italic}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">&larr; Retour au portfolio</a>
+<div class="eyebrow">Fiche détaillée / Situation professionnelle</div>
+<h1>Remplacement d'un commutateur endommagé par la foudre à la MDPH</h1>
+<div class="tags"><span class="tag">Commutateur Aruba HPE 6200F</span><span class="tag">PuTTY</span><span class="tag">Incident</span><span class="tag">MDPH</span></div>
+
+<h2>Identification</h2>
+<table>
+<tr><td>Organisation</td><td>Conseil départemental de la Guadeloupe, service Réseau</td></tr>
+<tr><td>Lieu</td><td>MDPH (Maison départementale des personnes handicapées)</td></tr>
+<tr><td>Période</td><td>03/07/2026</td></tr>
+</table>
+
+<h2>Contexte</h2>
+<p>Suite à un orage, la foudre a mis hors service le commutateur de la MDPH. Les agents du site n'avaient plus accès à Internet, aux téléphones IP ni aux imprimantes.</p>
+
+<h2>Besoin</h2>
+<p>Rétablir au plus vite l'accès à Internet, aux téléphones IP et aux imprimantes pour les agents du site.</p>
+
+<h2>Ressources et contraintes</h2>
+<p>Nouveau commutateur Aruba HPE 6200F, câble console et PuTTY (liaison série), ancienne configuration servant de base. Contrainte de temps : remettre le site en service le plus rapidement possible, car les agents ne pouvaient plus travailler correctement.</p>
+
+<h2>Étapes réalisées</h2>
+<ol><li>Signalement de la panne par la MDPH, puis déplacement sur site avec l'équipe pour constater le problème : plus d'Internet, de téléphones IP ni d'imprimantes, à cause du commutateur mis hors service par l'orage. Les autres équipements étaient allumés : le commutateur était le seul élément hors service.</li><li>Le lendemain, configuration du nouveau commutateur Aruba HPE 6200F, qui m'a été confiée. Je m'y suis connecté avec PuTTY en liaison série (port console), en réglant la vitesse indiquée dans la documentation du constructeur (115200 bauds). J'ai ensuite repris une ancienne configuration comme base (VLAN, liaisons trunk).</li><li>Retour sur site : débranchement de tous les câbles de l'ancien commutateur, puis dévissage et retrait de la mini-baie.</li><li>Installation du nouveau commutateur dans la mini-baie, rebranchement des câbles et organisation propre du câblage.</li><li>Tests des équipements du site : postes, imprimantes IP et téléphones IP. Tout fonctionnait, sauf les téléphones IP qui restaient bloqués en chargement (voir « Difficultés rencontrées »).</li></ol>
+
+<h2>Difficultés rencontrées</h2>
+<p><strong>Problème :</strong> Après le remplacement, les postes et le réseau fonctionnaient, mais les téléphones IP restaient bloqués en chargement.</p>
+<p><strong>Cause :</strong> J'ai configuré le nouveau commutateur à partir du modèle de configuration fourni par le service. Ce modèle ne déclarait pas le VLAN de la téléphonie comme VLAN voice, et je ne savais pas encore que cette ligne était nécessaire. Sans elle, les téléphones ne récupéraient pas leur configuration.</p>
+<p><strong>Solution :</strong> L'agent qui m'encadrait a identifié l'oubli et ajouté la ligne <code>voice</code>. Les téléphones ont ensuite démarré normalement.</p>
+<p><strong>Ce que j'en retiens :</strong> Un VLAN voice ne se configure pas comme un VLAN de données. Un modèle de configuration doit être vérifié et adapté au site. Depuis, je vérifie ce paramètre et je teste un téléphone IP avant de considérer une intervention comme terminée.</p>
+
+<h2>Résultat</h2>
+<p>Après l'ajout de la ligne <code>voice</code>, tous les équipements du site fonctionnaient : postes, imprimantes IP et téléphones IP. Le service a été rétabli le lendemain du premier déplacement sur site.</p>
+
+<h2>Compétences mobilisées</h2>
+<ul><li>Répondre aux incidents et aux demandes d'assistance et d'évolution</li><li>Mettre à disposition des utilisateurs un service informatique</li><li>Installer, tester et déployer une solution d'infrastructure réseau</li><li>Exploiter, dépanner et superviser une solution d'infrastructure réseau</li></ul>
+
+<h2 hidden>Productions associées</h2>
+<p hidden>Photo des téléphones IP bloqués en chargement. <span class="fill-me">[Photo de la mini-baie après intervention, extrait de configuration sans mot de passe]</span></p>
+
+<h2>Bilan</h2>
+<p hidden><span class="fill-me">[Ce que tu as appris, ce que tu ferais différemment]</span></p>
+<p><strong>Piste d'amélioration :</strong> Mieux protéger les équipements réseau du site contre les surtensions, avec un onduleur équipé d'une protection parafoudre et un parafoudre sur l'installation électrique. Cela réduirait fortement le risque qu'un nouvel orage mette le commutateur hors service.</p>
+</div>
+</body>
+</html>
